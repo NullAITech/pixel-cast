@@ -17,7 +17,7 @@ Pixel ADB bridge and scrcpy mirror over Tailscale, served from `127.0.0.1:8148`.
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/pixel-cast.git
+git clone https://github.com/NullAITech/pixel-cast.git
 cd pixel-cast
 python3 -m pip install fastapi uvicorn pydantic httpx pytest
 ./bin/pixel-cast serve --host 127.0.0.1 --port 8148
